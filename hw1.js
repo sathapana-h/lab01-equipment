@@ -1,2 +1,4 @@
-const name = 'ชื่อเล่นของคุณ'
+
+const name = 'ยิว'
+
 document.querySelector('#greeting').textContent = `ยินดีต้อนรับ ดูแลโดย ${name}`
